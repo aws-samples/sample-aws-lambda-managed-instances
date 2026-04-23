@@ -18,6 +18,11 @@ AWS Lambda Managed Instances (LMI) runs Lambda functions on longer-lived AWS-man
 
 - **[Retirement Savings Simulator](./examples/fsi/sample-retirement-savings-simulator/)** - Monte Carlo simulation for retirement planning using sustained CPU-intensive parallel processing
 
+
+### Performance
+
+- **[Java Lambda Optimization Benchmark](./examples/performance/java-lambda-optimization/)** - Compares Spring Boot 3.4 workloads across 4 Lambda deployment modes (Standard, SnapStart, LMI, GraalVM Native) with 3 use cases: PDF generation, data aggregation, and API orchestration
+
 ### Tools
 
 - **[LMI Pricing Calculator](https://s12d.com/lmi_tco)** - Interactive cost calculator for comparing AWS Lambda Managed Instances pricing
