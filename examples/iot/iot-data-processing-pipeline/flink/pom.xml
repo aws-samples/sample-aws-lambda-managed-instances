@@ -29,7 +29,7 @@
         <aws.sdk.version>2.25.70</aws.sdk.version>
 
         <!-- Parquet / Avro -->
-        <parquet.version>1.14.1</parquet.version>
+        <parquet.version>1.15.2</parquet.version>
         <avro.version>1.11.3</avro.version>
 
         <!-- Jackson -->
