@@ -10,6 +10,9 @@ In this post, you'll learn how to build, test, and deploy this pipeline in your 
 
 The pipeline processes IoT telemetry through four stages: ingestion, processing, analytics, and delivery.
 
+<img width="1920" height="1401" alt="image" src="https://github.com/user-attachments/assets/88773630-10ea-4bde-ad0c-44831dcd6e9c" />
+
+
 ```
 IoT Devices ──► IoT Core ──► Kinesis (raw) ──► Lambda LMI ──► Kinesis (enriched) ──► Flink
    (MQTT)        (X.509)      (buffer)         (validate/       (processed)          (analytics)
